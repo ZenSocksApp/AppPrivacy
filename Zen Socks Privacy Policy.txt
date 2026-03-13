@@ -1,0 +1,33 @@
+Zen Socks IOS App Privacy Policy
+
+Last Updated: March 13, 2026
+
+Zen Socks (“we”) respects your privacy. This Privacy Policy explains how we handle information when you use our mobile application, Zen Socks (the "App").
+
+Information We Collect
+We do not collect, store, or transmit any personal information from you. The App operates entirely locally on your device.
+
+- We use UserDefaults (a standard iOS storage mechanism) to save your non-personal preferences, such as last-selected timer duration and intensity level for each preset. These are stored only on your device and are never sent to us or any third party.
+- No analytics, crash reports, identifiers (like IDFA), location data, health data, contacts, photos, microphone, camera, or any other personal or sensitive data is collected or accessed.
+
+Information We Do Not Collect
+- No personal data
+- No usage data beyond what is required for the App to function locally
+- No device identifiers for tracking
+- No data sharing with third parties or advertisers
+
+How We Use Information
+Since we collect no personal information, there is no use, sharing, or disclosure of such data.
+
+Children's Privacy
+The App is not directed to children under the age of 13. We do not knowingly collect personal information from children.
+
+Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any changes will be posted here with an updated "Last Updated" date.
+
+Contact Us
+If you have any questions about this Privacy Policy, please contact us at:
+
+ZenSocksContact@proton.me
+
+By using the App, you agree to this Privacy Policy.
